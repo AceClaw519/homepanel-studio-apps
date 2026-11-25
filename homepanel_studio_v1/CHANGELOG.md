@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.7
+
+- Add Smart Guides, enabled by default, for edge and center alignment while moving widgets and containers.
+- Add an independent Full Guides toggle so full-length edge lines can be shown alongside Smart Guides.
+- Add Polar license-key compatibility while retaining existing signed licenses and Lemon Squeezy receipt verification.
+- Allow activation with a different eligible live key after confirmed deactivation, without resetting the installation.
+- Keep active and uncertain licensing operations protected against key switching; preserve dashboards and saved Pro widget settings.
+
 ## 1.0.6
 
 - Add a versioned AI knowledge download under Settings → Help, with public-safe guidance and exact configuration vocabulary.
