@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.8
+
+- Automatically route Polar keys to the verified public Polar service while preserving existing Lemon Squeezy licenses.
+
+- Add local license removal without needing the original key; its activation slot remains used.
+- Allow another eligible key after local removal, retaining the old slot and reusing previous keys without duplicate slots.
+- Add Buy Now and Activate Pro actions to the Free dashboard library, Add dialog and License settings.
+- Clarify Pro licensing copy and preserve dashboards, saved widget settings and installation identity.
+- Improve activation checkpoint resilience without weakening recovery safeguards.
+
 ## 1.0.7
 
 - Add Smart Guides, enabled by default, for edge and center alignment while moving widgets and containers.
