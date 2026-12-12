@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.9
+
+- Add a shared Widget font with individual text overrides across multi-text widgets.
+- Apply to all text reconnects hidden and visible text without resetting other styling.
+- Keep Typography with the existing widget accordion sections and collapsed by default.
+- Include fan slider endpoints and speed-choice labels in shared typography.
+- Preserve existing saved-dashboard fonts and intentionally different preset fonts.
+
 ## 1.0.8
 
 - Automatically route Polar keys to the verified public Polar service while preserving existing Lemon Squeezy licenses.
