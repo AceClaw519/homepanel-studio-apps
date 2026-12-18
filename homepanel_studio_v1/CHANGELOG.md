@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.10
+
+- **Video backgrounds:** Choose from six new looping videos in Background Manager. Your current backgrounds stay unchanged, and deleted starter videos won’t return after an update.
+- **Design with AI:** Download the dashboard design guide from the Dashboard Library or the editor’s Dashboard actions (•••) menu to use with your own AI assistant.
+- **Camera imports:** When you import a dashboard, HomePanel Studio looks for matching motion sensors for cameras that don’t have one assigned. Existing assignments are preserved.
+- **Light controls:** Copy from and Apply to now hide unavailable lights and recheck them before transferring settings.
+
 ## 1.0.9
 
 - Add a shared Widget font with individual text overrides across multi-text widgets.
